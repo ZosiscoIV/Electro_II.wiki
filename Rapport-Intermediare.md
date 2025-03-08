@@ -81,20 +81,4 @@ Problèmes identifiés : Surchauffe de [composant].
 
 [Procédure de test](https://lien_vers_fichier/).
 
-Copy
 
----
-
-### Pages supplémentaires suggérées (exemples) :
-1. **`Objectifs-du-Projet.md`** : Détails des objectifs techniques/personnels.  
-2. **`Schema-Electronique.md`** : Schéma annoté + explications techniques.  
-3. **`Code-Exemples.md`** : Extraits de code commentés.  
-
----
-
-### `_Sidebar.md` (Pour organiser la navigation) :
-```markdown
-- [[Accueil|Home]]  
-- [[Objectifs|Objectifs-du-Projet]]  
-- [[Schéma|Schema-Electronique]]  
-- [[Programmation|Code-Exemples]]
