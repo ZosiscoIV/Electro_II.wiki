@@ -68,3 +68,10 @@
   ```plaintext
   [Résultat de simulation]
   Température max : 45°C @ 5V/2A
+
+Problèmes identifiés : Surchauffe de [composant].
+
+## 💻 Programmation
+
+---
+## ➡️ Prochaines Étapes
