@@ -1,4 +1,4 @@
-# Projet Elect II - Documentation
+# Projet Electronique Digitale II - Documentation
 
 **Dernière mise à jour** : 11/3
 
