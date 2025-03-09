@@ -18,7 +18,7 @@
 ---
 
 ## 🎯 Objectifs du Projet
-- **Objectif principal** : [Décrire en 1 phrase].  
+- **Objectif principal** : Mesurer les produits et indiquer le poids.  
 - **Objectifs techniques** :  
   - [ ] Développer [fonctionnalité X].  
   - [ ] Intégrer [composant Y].  
