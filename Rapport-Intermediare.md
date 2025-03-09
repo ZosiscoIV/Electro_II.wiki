@@ -67,7 +67,8 @@ https://app.asana.com/0/1209622047589382/1209621968369577
 ---
 
 ## ⚙️ Simulation
-- **Outils** : wokwi.  
+- **Outils** : wokwi. 
+- **Liens vers simulations**: https://wokwi.com/projects/424594435232370689 
 - **Résultats** :  
 
   [Résultat de simulation]
