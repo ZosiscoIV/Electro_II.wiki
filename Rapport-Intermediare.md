@@ -1,4 +1,4 @@
-# Projet [Nom du Projet] - Documentation
+# Projet Elect II - Documentation
 
 **Dernière mise à jour** : 11/3
 
