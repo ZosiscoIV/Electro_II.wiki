@@ -35,8 +35,8 @@
 |----------------------|--------------|------------|---------------|
 | Conception schéma    | Anne-Lore/Jiale    | 12/03      | ✅ Terminé    |
 | Simulation           | Antoine      | 12/03      | ✅ Terminé    |
-| Code firmware        | Theo         | 12/03      | ❌ En Cours   |
-| Raport               | Thomas       | 12/03      | ✅ Terminé    |
+| Code firmware        | Theo/Thomas  | 12/03      | ❌ En Cours   |
+| Raport               | Thomas/Jiale | 12/03      | ✅ Terminé    |
 | Site-Web             | Jiale        | 10/05      | ❌ En Cours   |
 
 
@@ -83,7 +83,8 @@ https://app.asana.com/0/1209622047589382/1209621968369577
 ## ➡️ Prochaines Étapes
 ---
 ## 📂 Documents Annexes
-[Datasheet du microcontrôleur](https://lien_vers_pdf/).
+![Screenshot 2025-03-09 174849](https://github.com/user-attachments/assets/e406ebef-c8a9-4732-9a10-38aea4e8657f)
+[DataSheet du Microcontroler](https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf)
 
 [Procédure de test](https://lien_vers_fichier/).
 
