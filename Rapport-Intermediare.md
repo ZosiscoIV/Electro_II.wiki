@@ -35,7 +35,7 @@
 |----------------------|--------------|------------|---------------|
 | Conception schéma    | Anne-Lore/Jiale    | 12/03      | ✅ Terminé    |
 | Simulation           | Antoine      | 12/03      | ✅ Terminé    |
-| Code firmware        | Theo         | 12/03      | ✅ Terminé    |
+| Code firmware        | Theo         | 12/03      | ❌ En Cours   |
 | Raport               | Thomas       | 12/03      | ✅ Terminé    |
 | Site-Web             | Jiale        | 10/05      | ❌ En Cours   |
 
@@ -67,8 +67,10 @@ https://app.asana.com/0/1209622047589382/1209621968369577
 ---
 
 ## ⚙️ Simulation
-- **Outils** : wokwi. 
-- **Liens vers simulations**: https://wokwi.com/projects/424594435232370689 
+- **Outils** : 
+  - wokwi. 
+- **Liens vers simulations** : 
+  - https://wokwi.com/projects/424594435232370689 
 - **Résultats** :  
 
   [Résultat de simulation]
