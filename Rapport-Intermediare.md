@@ -1,7 +1,6 @@
 # Projet [Nom du Projet] - Documentation
 
-**Dernière mise à jour** : [Date]  
-**Équipe** : [Membre 1], [Membre 2], [Membre 3]
+**Dernière mise à jour** : 11/3
 
 ---
 
