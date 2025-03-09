@@ -46,10 +46,10 @@ https://app.asana.com/0/1209622047589382/1209621968369577
 
 ## 🔌 Schéma Électronique
 **Fichier Fusion 360** :  
-- Lien vers le dépôt : [fichier_schema.f3z](lien_vers_fichier).  
 - Composants clés :  
-  - Microcontrôleur : [Modèle].  
+  - Microcontrôleur : Raspberry Pico.  
   - Capteurs : [Liste].  
+  - Afficheur 7 segements
 
 ![Schéma électronique](lien_vers_image.png)  
 *Schéma finalisé sous Fusion 360.*
@@ -57,24 +57,22 @@ https://app.asana.com/0/1209622047589382/1209621968369577
 ---
 
 ## 📊 État d'Avancement
-- **Progression globale** : 60%  
+- **Progression globale** : 35%  
 - **Derniers jalons** :  
-  - 05/03 : Schéma validé.  
-  - 10/03 : Alimentation testée.  
+  - 10/03 : Schéma validé.  
 - **Problèmes** :  
-  - Retard de livraison des [composants].  
-  - Solution temporaire : [Détails].  
-
+  - Manque de transistors dans la simulation wokwi
+- **Solutions Temporaires**:
+  - Simulations des transistors
 ---
 
 ## ⚙️ Simulation
-- **Outils** : Fusion 360 / SPICE / [Autre].  
+- **Outils** : wokwi.  
 - **Résultats** :  
-  ```plaintext
-  [Résultat de simulation]
-  Température max : 45°C @ 5V/2A
 
-Problèmes identifiés : Surchauffe de [composant].
+  [Résultat de simulation]
+
+
 
 ## 💻 Programmation
 
