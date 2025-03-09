@@ -37,6 +37,8 @@
 | Simulation           | [Membre 2]    | 15/03      | 🚧 En cours   |
 | Code firmware        | [Membre 3]    | 12/03      | ❌ En retard  |
 
+https://app.asana.com/0/1209622047589382/1209621968369577
+
 ---
 
 ## 🔌 Schéma Électronique
