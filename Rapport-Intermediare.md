@@ -31,11 +31,14 @@
 ---
 
 ## 👥 Répartition du Travail
-| Tâche                | Responsable   | Échéance   | Statut       |
-|----------------------|---------------|------------|--------------|
-| Conception schéma    | [Membre 1]    | 10/03      | ✅ Terminé    |
-| Simulation           | [Membre 2]    | 15/03      | 🚧 En cours   |
-| Code firmware        | [Membre 3]    | 12/03      | ❌ En retard  |
+| Tâche                | Responsable   | Échéance   |  Statut      |
+|----------------------|--------------|------------|---------------|
+| Conception schéma    | Anne-Lore/Jiale    | 12/03      | ✅ Terminé    |
+| Simulation           | Antoine      | 12/03      | ✅ Terminé    |
+| Code firmware        | Theo         | 12/03      | ✅ Terminé    |
+| Raport               | Thomas       | 12/03      | ✅ Terminé    |
+| Site-Web             | Jiale        | 10/05      | ❌ En Cours   |
+
 
 https://app.asana.com/0/1209622047589382/1209621968369577
 
