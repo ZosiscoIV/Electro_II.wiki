@@ -82,6 +82,7 @@ Le poids est affiché en temps réel sur un écran à 2 chiffres et 7 segments, 
 
 ---
 ## ➡️ Prochaines Étapes
+
 -Le branchement sur le breadboard
 -Vérification de la programmation
 -Le site web
