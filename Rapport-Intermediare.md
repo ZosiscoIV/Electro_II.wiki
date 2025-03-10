@@ -29,6 +29,7 @@
       application. A la fin de se projet, j'espère que je pourrai appendre des savoirs qui me serviront dans le futur (métiers(?)).
   - *Ann-Lore*  
   - *Theo*
+    - Mon objectif personnel est d'apprendre à concevoir et à créer un circuit électronique capable de connecter plusieurs composants afin de réaliser un objet fonctionnel. Cela me permettrait de prendre une avance significative sur d'autres projets personnels que j'ai en tête et de développer des compétences supplémentaires. Maîtriser cette technologie serait un véritable atout pour mes projets futurs.
   - *Thomas*
     - Mon objectif personnel est d’apprendre à concevoir et réaliser un circuit imprimé (PCB) de A à Z. Pour cela, je souhaite voir comment ce fait la conception schématique à l’aide de logiciels spécialisés comme Fusion. Cet apprentissage me permettrait de concrétiser des projets électroniques personnels, de prototyper des idées innovantes, et de gagner en autonomie dans la matérialisation de mes conceptions électroniques.
 
