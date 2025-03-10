@@ -74,14 +74,15 @@ https://app.asana.com/0/1209622047589382/1209621968369577
   - wokwi. 
 - **Liens vers simulations** : 
   - https://wokwi.com/projects/424594435232370689 
-- **Résultats** :  
+- **Etat d'avancement** :  
 
-  [Résultat de simulation]
+  [Etat d'avancement]
 
 
 
 ## 💻 Programmation
-
+- **Etat d'avancement** :  
+  [Etat d'avancement]
 ---
 ## ➡️ Prochaines Étapes
 ---
