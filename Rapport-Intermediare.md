@@ -60,13 +60,9 @@ https://app.asana.com/0/1209622047589382/1209621968369577
 ---
 
 ## 📊 État d'Avancement
-- **Progression globale** : 35%  
-- **Derniers jalons** :  
-  - 10/03 : Schéma validé.  
-- **Problèmes** :  
-  - Manque de transistors dans la simulation wokwi
-- **Solutions Temporaires**:
-  - Simulations des transistors
+### **État d'Avancement de la Simulation**
+On a vite finis la simulation qui a été delegué a Antoine. 
+### **État d'Avancement de la Programation**
 ---
 
 ## ⚙️ Simulation
@@ -74,15 +70,12 @@ https://app.asana.com/0/1209622047589382/1209621968369577
   - wokwi. 
 - **Liens vers simulations** : 
   - https://wokwi.com/projects/424594435232370689 
-- **Etat d'avancement** :  
 
-  [Etat d'avancement]
-
+---
 
 
 ## 💻 Programmation
-- **Etat d'avancement** :  
-  [Etat d'avancement]
+
 ---
 ## ➡️ Prochaines Étapes
 ---
