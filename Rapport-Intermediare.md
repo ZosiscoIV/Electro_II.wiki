@@ -23,7 +23,10 @@
   - [ ] Intégrer [composant Y].  
 - **Objecctifs Personelles** :
   - *Antoine*
-  - *Jiale*
+  - *Jiale* 
+    - Mon objectif personnel est de créer site web pour le projet et essayer de récupérer les données calculer par le raspberry. Pour fusion, je souhaite 
+      comprendre comment utiliser ce logiciel correctement et créer (peut-être) d'autre projet électronique, dans le futur, à l'aide de cette 
+      application. A la fin de se projet, j'espère que je pourrai appendre des savoirs qui me serviront dans le futur (métiers(?)).
   - *Ann-Lore*  
   - *Theo*
   - *Thomas*
