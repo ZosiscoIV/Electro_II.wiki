@@ -19,13 +19,17 @@
 ## 🎯 Objectifs du Projet
 - **Objectif principal** : Mesurer les produits et indiquer le poids.  
 - **Objectifs techniques** :  
-  - [ ] Développer [fonctionnalité X].  
+  - [ ] Développer un systeme de pessee.  
   - [ ] Intégrer [composant Y].  
-- **Critères de réussite** :  
-  - Performance : [Détails].  
-  - Budget : [Montant/Contraintes].  
+- **Objecctifs Personelles** :
+  - *Antoine*
+  - *Jiale*
+  - *Ann-Lore*  
+  - *Theo*
+  - *Thomas*
+    - Mon objectif personnel est d’apprendre à concevoir et réaliser un circuit imprimé (PCB) de A à Z. Pour cela, je souhaite voir comment ce fait la conception schématique à l’aide de logiciels spécialisés comme Fusion. Cet apprentissage me permettrait de concrétiser des projets électroniques personnels, de prototyper des idées innovantes, et de gagner en autonomie dans la matérialisation de mes conceptions électroniques.
 
-[Voir les détails](Objectifs-du-Projet.md).
+
 
 ---
 
