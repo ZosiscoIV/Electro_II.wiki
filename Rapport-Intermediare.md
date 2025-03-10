@@ -38,8 +38,8 @@
 |----------------------|--------------|------------|---------------|
 | Conception schéma    | Anne-Lore/Jiale    | 12/03      | ✅ Terminé    |
 | Simulation           | Antoine      | 12/03      | ✅ Terminé    |
-| Code firmware        | Theo/Thomas/Antoine  | 12/03      |  ✅ Terminé   |
-| Raport               | Thomas/Jiale | 12/03      | ✅ Terminé    |
+| Code firmware        | Théo/Thomas/Antoine  | 12/03      |  ✅ Terminé   |
+| Rapport              | Thomas/Jiale | 12/03      | ✅ Terminé    |
 | Site-Web             | Jiale        | 10/05      | ❌ En Cours   |
 
 
