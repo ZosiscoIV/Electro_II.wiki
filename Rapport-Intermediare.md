@@ -82,10 +82,10 @@ Le poids est affiché en temps réel sur un écran à 2 chiffres et 7 segments, 
 
 ---
 ## ➡️ Prochaines Étapes
-* -Le branchement sur le breadboard
--Vérification de la programmation
--Le site web
--Récupération des données
+* Le branchement sur le breadboard
+* Vérification de la programmation
+* Le site web
+* Récupération des données
 ---
 ## 📂 Documents Annexes
 ![Screenshot 2025-03-09 174849](https://github.com/user-attachments/assets/e406ebef-c8a9-4732-9a10-38aea4e8657f)
