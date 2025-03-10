@@ -28,6 +28,9 @@
       comprendre comment utiliser ce logiciel correctement et créer (peut-être) d'autre projet électronique, dans le futur, à l'aide de cette 
       application. A la fin de se projet, j'espère que je pourrai appendre des savoirs qui me serviront dans le futur (métiers(?)).
   - *Ann-Lore*  
+    - Mon objectif est de concrétiser une idée de projet et de la transformer en un projet concret et fonctionnel. En travaillant avec Fusion 360, je veux mieux comprendre la conception électronique et apprendre à passer d’un schéma à un circuit imprimé prêt à être fabriqué. Cela me permettra d’avoir aussi une vision plus concrète du projet avant sa fabrication.
+    - Un autre point important pour moi est de réussir à récupérer et traiter les données du capteur de poids, les stocker dans une base de données, puis les afficher sur un site web. Ça me permettra d’explorer comment faire communiquer l’électronique avec une application web et de mieux comprendre l’interaction entre ces deux domaines.
+
   - *Theo*
     - Mon objectif personnel est d'apprendre à concevoir et à créer un circuit électronique capable de connecter plusieurs composants afin de réaliser un objet fonctionnel. Cela me permettrait de prendre une avance significative sur d'autres projets personnels que j'ai en tête et de développer des compétences supplémentaires. Maîtriser cette technologie serait un véritable atout pour mes projets futurs.
   - *Thomas*
