@@ -64,8 +64,12 @@ https://app.asana.com/0/1209622047589382/1209621968369577
 
 ## 📊 État d'Avancement
 ### **État d'Avancement de la Simulation**
-On a vite finis la simulation qui a été delegué a Antoine. 
+-On a vite finis la simulation qui a été delegué a Antoine. 
+### **État d'Avancement du montage**
+-Le montage complet n'est pas encore fini.
 ### **État d'Avancement de la Programation**
+-La programmation a été fini par Antoine mais pas encore vérifier avec le montage.
+-Le site web a déjà un HTML et CSS de créer mais la récupération des données est à faire et des changement sur le site web sont encore possible.
 ---
 
 ## ⚙️ Simulation
