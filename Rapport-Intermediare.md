@@ -60,9 +60,12 @@ https://app.asana.com/0/1209622047589382/1209621968369577
   - Capteurs : [Liste].  
   - Afficheur 7 segements
 
-![Schéma électronique](lien_vers_image.png)  
+*Schéma électronique*
+
 ![Capture d'écran 2025-03-11 211232](https://github.com/user-attachments/assets/d538e6d6-8aee-404e-b8f6-76cd4e51a356)
+
 *Schéma finalisé sous Fusion 360.*
+
 ![Capture d'écran 2025-03-11 211258](https://github.com/user-attachments/assets/5c31aeca-ad79-44b9-8c4b-ad3a63b346ae)
 
 
