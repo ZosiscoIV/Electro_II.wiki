@@ -23,6 +23,7 @@
   - [ ] Intégrer [composant Y].  
 - **Objecctifs Personelles** :
   - *Antoine*
+    - Mon objectif personnel pour ce projet d’électronique est d’apprendre à intégrer et utiliser efficacement les différentes matières requises, telles que l’électronique, la programmation et la conception de circuits, afin de concevoir un système fonctionnel et optimisé. Ce qui m'intéressait le plus c'était d'avoir l'occasion d'essayer des nouvelles choses avec un microcontrôleur que je ne ferais pas hors du cadre de ce projet.
   - *Jiale* 
     - Mon objectif personnel est de créer un site web pour le projet et d’essayer de récupérer les données calculées par le Raspberry Pi. Pour Fusion, je 
       souhaite comprendre comment utiliser ce logiciel correctement et, peut-être, créer d'autres projets électroniques à l'avenir grâce à cette 
