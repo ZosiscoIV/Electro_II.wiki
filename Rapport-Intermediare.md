@@ -85,7 +85,8 @@ https://app.asana.com/0/1209622047589382/1209621968369577
   - wokwi. 
 - **Liens vers simulations** : 
   - https://wokwi.com/projects/424594435232370689 
--**Schéma de la simulation** : 
+
+- **Schéma de la simulation** : 
 ![Capture d'écran 2025-03-11 211121](https://github.com/user-attachments/assets/6a3e3a47-dd6a-47c8-bb7e-90de6bce7856)
 
 
