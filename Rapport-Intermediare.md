@@ -56,8 +56,7 @@ https://app.asana.com/0/1209622047589382/1209621968369577
 ## 🔌 Schéma Électronique
 **Fichier Fusion 360** :  
 - Composants clés :  
-  - Microcontrôleur : Raspberry Pico.  
-  - Capteurs : [Liste].  
+  - Microcontrôleur : Raspberry Pico
   - Afficheur 7 segements
 
 *Schéma électronique*
