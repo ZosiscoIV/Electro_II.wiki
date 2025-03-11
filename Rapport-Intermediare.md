@@ -18,7 +18,7 @@
 
 ## 🎯 Objectifs du Projet
 - **Objectif principal** : 
-- Concevoir un système électronique intelligent capable de mesurer avec précision le poids d'objets (jusqu'à 25 kg) à l'aide d'un capteur de force (cellule de charge et module HX711), d'afficher le résultat en temps réel sur un afficheur 7 segments multiplexé, et de déclencher une alarme visuelle (LED) et sonore (buzzer) en cas de surcharge. Le système intègre également une interface web (via Raspberry Pi Pico) pour visualiser et enregistrer les données dans une base de données, offrant une solution complète pour la gestion de poids dans des contextes logistiques, industriels ou domestiques.
+  - Concevoir un système électronique intelligent capable de mesurer avec précision le poids d'objets (jusqu'à 25 kg) à l'aide d'un capteur de force (cellule de charge et module HX711), d'afficher le résultat en temps réel sur un afficheur 7 segments multiplexé, et de déclencher une alarme visuelle (LED) et sonore (buzzer) en cas de surcharge. Le système intègre également une interface web (via Raspberry Pi Pico) pour visualiser et enregistrer les données dans une base de données, offrant une solution complète pour la gestion de poids dans des contextes logistiques, industriels ou domestiques.
 - **Objecctifs Personelles** :
   - *Antoine*
     - Mon objectif personnel pour ce projet d’électronique est d’apprendre à intégrer et utiliser efficacement les différentes matières requises, telles que l’électronique, la programmation et la conception de circuits, afin de concevoir un système fonctionnel et optimisé. Ce qui m'intéressait le plus c'était d'avoir l'occasion d'essayer des nouvelles choses avec un microcontrôleur que je ne ferais pas hors du cadre de ce projet.
